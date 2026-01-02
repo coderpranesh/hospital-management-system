@@ -124,33 +124,6 @@ python app.py
 - **treatments** - Treatment records (diagnosis, prescription, notes)
 - **doctor_availability** - Doctor schedule slots (morning/evening)
 
-## Screenshots
-
-### Homepage
-Modern hero section with professional dark theme
-
-![Homepage](screenshots/homepage.png)
-
-### Login/Register
-Clean branded login page with stats
-
-![Login](screenshots/login.png)
-![Register](screenshots/register.png)
-
-### Admin Dashboard
-Manage doctors, patients, and appointments
-
-![Admin Dashboard](screenshots/admin_dashboard.png)
-
-### Doctor Dashboard
-View appointments and update treatments
-
-![Doctor Dashboard](screenshots/doctor_dashboard.png)
-
-### Patient Dashboard
-Book appointments and view history
-
-![Patient Dashboard](screenshots/patient_dashboard.png)
 
 ## What I Learned
 
@@ -181,6 +154,4 @@ Feel free to fork this project and make improvements! Some ideas:
 - Improve UI design
 - Add more features (lab reports, pharmacy, etc.)
 
-## License
 
-MIT License
